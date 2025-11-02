@@ -1,0 +1,24 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Noto Sans, "Apple Color Emoji", "Segoe UI Emoji";
+  color: #0b1324;
+  background: #f6f7fb;
+}
+.container { max-width: 960px; margin: 0 auto; padding: 24px; }
+.card {
+  background: white; border-radius: 12px; padding: 20px; box-shadow: 0 8px 24px rgba(28,46,69,0.08);
+}
+.button {
+  background: #0ea5e9; color: white; border: none; padding: 10px 16px; border-radius: 8px; cursor: pointer; font-weight: 600;
+}
+.button:disabled { opacity: 0.6; cursor: not-allowed; }
+.input { width: 100%; padding: 12px 14px; border: 1px solid #d6d9e2; border-radius: 8px; font-size: 16px; }
+.row { display: flex; gap: 12px; align-items: center; }
+.badge { display: inline-block; padding: 2px 8px; background: #e0f2fe; color: #0369a1; border-radius: 999px; font-size: 12px; font-weight: 700; }
+.progress { display: grid; gap: 8px; margin-top: 12px; }
+.progress-item { display: flex; align-items: center; gap: 8px; }
+.progress-item .dot { width: 10px; height: 10px; border-radius: 50%; background: #93c5fd; }
+.progress-item.done .dot { background: #22c55e; }
+.link { color: #1d4ed8; text-decoration: none; }
+.footer { color: #6b7280; font-size: 12px; margin-top: 16px; }
